@@ -1,0 +1,85 @@
+/* ============================================
+   Hallmark · ISAGRAFIKA Dashboard tokens
+   Custom theme · brand rose anchored · technical genre
+   ============================================ */
+
+:root {
+  /* ---- Paper (dark technical) ---- */
+  --color-paper:       oklch(12.5% 0.008 260);   /* deep navy-black */
+  --color-paper-2:     oklch(16%   0.01  260);   /* card surface */
+  --color-paper-3:     oklch(20%   0.012 260);   /* hover / elevated */
+  --color-paper-4:     oklch(25%   0.015 260);   /* border emphasis */
+
+  /* ---- Brand accent (rose → OKLCH) ---- */
+  --color-accent:      oklch(56%  0.23   18);    /* #F43F5E brand rose */
+  --color-accent-2:    oklch(60%  0.18   18);    /* lighter rose */
+  --color-accent-3:    oklch(46%  0.20   18);    /* darker rose */
+  --color-accent-glow: oklch(56%  0.23   18 / 0.15); /* glow tint */
+
+  /* ---- Semantic status ---- */
+  --color-success:     oklch(72%  0.16   150);   /* #6EE7B7 mint */
+  --color-success-dim: oklch(72%  0.16   150 / 0.12);
+  --color-warning:     oklch(85%  0.15   95);    /* #FDE047 yellow */
+  --color-warning-dim: oklch(85%  0.15   95 / 0.12);
+  --color-danger:      oklch(52%  0.20   22);    /* #BE123C crimson */
+  --color-danger-dim:  oklch(52%  0.20   22 / 0.12);
+
+  /* ---- Neutrals ---- */
+  --color-text:        oklch(94%  0.005 260);    /* white-ish */
+  --color-text-2:      oklch(72%  0.010 260);    /* secondary */
+  --color-text-3:      oklch(52%  0.012 260);    /* muted */
+  --color-border:      oklch(28%  0.015 260);    /* subtle borders */
+  --color-border-2:    oklch(35%  0.020 260);    /* stronger border */
+
+  /* ---- Focus ring ---- */
+  --color-focus:       oklch(60%  0.18   18);
+
+  /* ---- Typography ---- */
+  --font-display:      'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body:         'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono:         'JetBrains Mono', 'SF Mono', 'Fira Code', monospace;
+
+  /* ---- Type scale (4-pt system) ---- */
+  --text-xs:           0.6875rem;    /* 11px */
+  --text-sm:           0.8125rem;    /* 13px */
+  --text-base:         0.9375rem;    /* 15px */
+  --text-lg:           1.125rem;     /* 18px */
+  --text-xl:           1.375rem;     /* 22px */
+  --text-2xl:          1.75rem;      /* 28px */
+  --text-display:      2.25rem;      /* 36px */
+  --text-display-s:    1.75rem;      /* 28px — small display */
+
+  /* ---- Spacing (4-pt scale) ---- */
+  --space-1:           4px;
+  --space-2:           8px;
+  --space-3:           12px;
+  --space-4:           16px;
+  --space-5:           20px;
+  --space-6:           24px;
+  --space-8:           32px;
+  --space-10:          40px;
+  --space-12:          48px;
+  --space-16:          64px;
+
+  /* ---- Radii ---- */
+  --radius-sm:         4px;
+  --radius-md:         8px;
+  --radius-lg:         12px;
+  --radius-xl:         20px;
+
+  /* ---- Shadows ---- */
+  --shadow-sm:         0 1px 2px oklch(0% 0 0 / 0.20);
+  --shadow-md:         0 4px 12px oklch(0% 0 0 / 0.25);
+  --shadow-lg:         0 8px 24px oklch(0% 0 0 / 0.30);
+  --shadow-glow:       inset 0 0 0 1px var(--color-accent-glow);
+
+  /* ---- Easing ---- */
+  --ease-out:          cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in:           cubic-bezier(0.4, 0, 0.68, 0.06);
+  --ease-in-out:       cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* ---- Durations ---- */
+  --dur-fast:          150ms;
+  --dur-base:          250ms;
+  --dur-slow:          400ms;
+}
